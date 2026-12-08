@@ -9,4 +9,4 @@ if [[ "${target_platform}" == "linux-ppc64le" ]]; then
 fi
 
 go build -o=${PREFIX}/bin/${PKG_NAME} -ldflags="-s -w"
-go-licenses save . --save_path=license-files
+go-licenses save . --save_path=license-files --ignore=filippo.io/nistec/internal/fiat
