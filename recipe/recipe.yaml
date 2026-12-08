@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "11.6.9"
+  version: "11.7.2"
 
 package:
   name: croc
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/schollz/croc/archive/v${{ version }}.tar.gz
-  sha256: ddb929d6c95c4ca49b250f6f03c9ff4c95b8adb1e44ae8d9430363f5e4cf5235
+  sha256: c1da05749622cc3fdf9a16f793c2714fb23ce6faf8eef13607bb69b7770996d6
 
 build:
   number: 0
